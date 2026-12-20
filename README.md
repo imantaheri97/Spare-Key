@@ -1,6 +1,6 @@
 # کلید یدک | Spare Key
 
-[**دانلود برای ویندوز • Download for Windows**](https://github.com/imantaheri97/Spare-Key/raw/refs/heads/main/SpareKey-Windows.zip) · [English](#english) · [MIT](LICENSE)
+[**دانلود برای ویندوز • Download for Windows**](https://github.com/imantaheri97/Spare-Key/releases/download/v1.0.0/SpareKey-Windows.zip) · [English](#english) · [MIT](LICENSE)
 
 Temporarily replace a broken key on Windows 10 or 11. Run **SpareKey-EN.exe** for English or **SpareKey.exe** for Persian.
 
